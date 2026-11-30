@@ -1,0 +1,44 @@
+{
+  "source_pdf": "Mega Archivo visual Cuento Carmesi.pdf",
+  "pages_total": 104,
+  "branch": "illustrated-cuento-carmesi-safe-selection",
+  "repo": "DarkCry10/darkcry10.github.io",
+  "status": "catalog_only_image_binaries_not_yet_committed",
+  "public_neutral_selection": [
+    {
+      "page": 1,
+      "filename": "01_eros_sala_retrato.webp",
+      "subject": "Eros",
+      "description": "Retrato individual en sala; referencia de personaje y ambiente doméstico.",
+      "fidelity": "Alta para aspecto general y espacio; no es una escena literal.",
+      "priority": "Alta"
+    },
+    {
+      "page": 12,
+      "filename": "12_tono_retrato_traje.webp",
+      "subject": "Toño",
+      "description": "Retrato individual con vestuario ejecutivo.",
+      "fidelity": "Alta en vestuario; media en contexto escénico.",
+      "priority": "Alta"
+    },
+    {
+      "page": 45,
+      "filename": "45_ib_en_el_aula.webp",
+      "subject": "I.B.",
+      "description": "I.B. solo en aula; cuadernos, uniforme y pin Kitsune.",
+      "fidelity": "Alta para entorno escolar y objetos; la apariencia juvenil exige uso neutral.",
+      "priority": "Muy alta"
+    },
+    {
+      "page": 54,
+      "filename": "54_ib_consulta_el_telefono.webp",
+      "subject": "I.B.",
+      "description": "I.B. solo consultando el teléfono junto al entorno escolar.",
+      "fidelity": "Alta para la acción general de consultar mensajes.",
+      "priority": "Muy alta"
+    }
+  ],
+  "excluded_from_public_illustrated_sequence": "Images depicting intimate/sexual scenes with I.B. represented as childlike or ambiguously aged.",
+  "local_package": "Un_cuento_carmesi_seleccion_visual_segura.zip",
+  "note": "Image binaries have not yet been committed to this GitHub branch."
+}
