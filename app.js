@@ -558,7 +558,7 @@ Que en la cama me haga grita-ah-ah-ah-ar
 Delete my age, pretend I'm danger
 Say my name like I'm a stranger
 You're not my father, but you could be my man.`
-  }
+  },
   {
     title: "Echoes of Blue EP (Era 3.5)",
     category: "chronology",
