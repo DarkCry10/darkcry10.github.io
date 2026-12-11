@@ -917,9 +917,15 @@ function displayTrackDetail(song) {
     <h3 class="detail-title">${escapeHTML(song.title)}</h3>
     <div class="detail-section-title">Lectura y posición narrativa</div>
     <p class="detail-text">${escapeHTML(song.analysis)}</p>
-    <div class="detail-section-title">Fragmento público seleccionado</div>
-    <pre class="lyrics-box">${escapeHTML(song.lyrics)}</pre>
-    <p class="detail-source-note">Fragmento curatorial del archivo. La letra completa se facilita previa autorización del artista.</p>
+    ${song.lyrics ? `
+      <div class="detail-section-title">Fragmento público seleccionado</div>
+      <pre class="lyrics-box">${escapeHTML(song.lyrics)}</pre>
+      <p class="detail-source-note">Fragmento curatorial del archivo. La letra completa se facilita previa autorización del artista.</p>
+    ` : `
+      <div class="detail-section-title">Estado del archivo</div>
+      <p class="detail-text">Esta ficha resume la secuencia oficial y su posición narrativa; no incluye un fragmento lírico público.</p>
+      <p class="detail-source-note">Ficha curatorial de cronología. Consulta las fuentes documentales para ampliar el contexto de esta obra.</p>
+    `}
     <div class="detail-document-link">
       <span>FUENTE COMPLETA</span>
       <a href="mailto:mriospard@gmail.com?subject=Solicitud%20de%20acceso%20a%20${encodeURIComponent(song.title)}">Solicitar permiso al artista ↗</a>
