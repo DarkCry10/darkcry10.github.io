@@ -100,21 +100,21 @@ const pillarEraData = [
     description: "El cuerpo intenta negociar el afecto y el agua no puede lavar la memoria. Durante la creación de este Pilar se utilizó Donna AI, dentro de la etapa inicial del proyecto, para dar tratamiento a un registro más árido, atravesado por ecos, pulsos y despertares cíclicos. La escritura de las letras permaneció en manos del autor.",
     anchor: "pilar-02", cover: "12-p11-crying-in-the-bubblebath.webp" },
   { id: "pilar-03", number: "03", title: "Walking through the Blue street", subtitle: "Era 3.0 · Ciudad · Entumecimiento",
-    description: "La metrópolis no cura la herida: amplifica el aislamiento. Violet camina entre lluvia, neón y sintetizadores repetitivos mientras la sensibilidad orgánica se extingue.",
+    description: "La metrópolis no cura la herida: amplifica el aislamiento. Violet camina entre lluvia, neón y sintetizadores repetitivos mientras la sensibilidad orgánica se extingue. El tramo urbano continúa en Echoes of Blue EP (Era 3.5) y alcanza su umbral terminal en Borrowed Warmth (Era 3.9).",
     anchor: "pilar-03", cover: "17-p16-walking-through-the-blue-street.webp" },
   { id: "pilar-04", number: "04", title: "I'm bad, so Bad", subtitle: "Era 4.0 · Dolly · Mutación psíquica",
-    description: "La vulnerabilidad se cubre con una armadura de neón. Dolly toma el micrófono, prescinde de los traductores algorítmicos y transforma la necesidad de amor en una fachada de poder.",
+    description: "La vulnerabilidad se cubre con una armadura de neón. Dolly toma el micrófono, prescinde de los traductores algorítmicos y transforma la necesidad de amor en una fachada de poder. Bad Baby EP (Era 4.9) prolonga esta fase como expansión posterior al Pilar.",
     anchor: "pilar-04", cover: "19-p18-i-m-bad-so-bad.webp" }
 ];
 
 const archiveProjectData = [
-  { eyebrow: "ORIGEN · SIDE A", title: "My LIVE “HOME”", subtitle: "El cuaderno que conserva la infancia de Invisible Boy.",
+  { eyebrow: "ERA 1.0 · ORIGEN · SIDE A", title: "My LIVE “HOME”", subtitle: "El cuaderno que conserva la infancia de Invisible Boy.",
     description: "Una memoria doméstica presentada como cuaderno infantil: dibujos, crayones, pequeños objetos y anotaciones que dejan ver lo que el niño todavía no sabe explicar.",
     relation: "Archivo de origen", cover: "33-p31-my-live-home-side-a.webp", links: [{ label: "Abrir el cuaderno de dibujo", url: "https://darkcry10.github.io/MyLIVEHOME/" }] },
   { eyebrow: "SUPERVIVENCIA · SIDE B", title: "A Plea for Shelter", subtitle: "Un teléfono encontrado y dos particiones de memoria.",
-    description: "El registro abandona el hogar y adopta la forma de un expediente recuperado. La ruta final se divide entre Soul Road y Body Road: dos respuestas distintas a una misma desprotección.",
-    relation: "Continuación conectada con My LIVE “HOME”", cover: "35-p33-a-plea-for-shelter-my-live-home-side-b.webp", links: [{ label: "Encontrar el teléfono", url: "https://darkcry10.github.io/APleaforShelter/" }] },
-  { eyebrow: "PERSPECTIVA · ARCHIVO MATERNO", title: "Mommy's Playground", subtitle: "La infancia narrada desde la lógica de los juguetes.",
+    description: "El Side B adopta la forma de un expediente telefónico recuperado y narra la supervivencia urbana en paralelo al tramo de las Eras 3.5–3.9. Su cierre conserva dos desenlaces alternativos: Soul Road y Body Road (Captivity).",
+    relation: "Side B paralelo a las Eras 3.5–3.9; no es un Pilar ni una continuación lineal", cover: "35-p33-a-plea-for-shelter-my-live-home-side-b.webp", links: [{ label: "Encontrar el teléfono", url: "https://darkcry10.github.io/APleaforShelter/" }] },
+  { eyebrow: "ERA X · ARCHIVO MATERNO", title: "Mommy's Playground", subtitle: "La infancia narrada desde la lógica de los juguetes.",
     description: "Yoyos, trompos y pelotas dejan de ser objetos inocentes: la metáfora del juego permite observar el control y la manipulación desde una voz distinta a la de I.B.",
     relation: "Obra conceptual conectada con el origen", cover: "34-p32-mommy-s-playground.webp",
     links: [
@@ -132,10 +132,10 @@ const archiveProjectData = [
     relation: "Toño y Eros son personajes distintos", cover: "10-p09-when-the-sky-turned-crimson-and-warm-side-a.webp", links: [{ label: "Leer el diario perdido", url: "https://darkcry10.github.io/CrimsonSky/" }] },
   { eyebrow: "MASTER TAPE · 13 PISTAS", title: "The Horror Film That Is My Life", subtitle: "La biografía convertida en una cinta VHS de terror.",
     description: "Trece películas y tres Tracking Markers organizan experiencias de infancia, juventud y adultez. El terror funciona como lenguaje para nombrar aquello que antes no podía explicarse.",
-    relation: "Lectura biográfica y transversal", cover: "30-p28-the-horror-film-that-is-my-life.webp", links: [{ label: "Reproducir la cinta maldita", url: "https://darkcry10.github.io/HorrorFilm/" }] },
-  { eyebrow: "AMPLIACIONES · ERA 4 / 5", title: "Dolly & DCX — The Ice Throne / Shadow & Ban",
+    relation: "Lectura biográfica y transversal", cover: "30-p28-the-horror-film-that-is-my-life.webp", links: [{ label: "Explorar la cinta maestra", url: "https://darkcry10.github.io/HorrorFilm/" }] },
+  { eyebrow: "ERA Z · EXPANSIONES DE RUTA", title: "Dolly & DCX — The Ice Throne / Shadow & Ban",
     subtitle: "Identidad, máscara, autonomía y conflicto con la interfaz.",
-    description: "Las expansiones asociadas a Dolly y DCX desarrollan la relación entre identidad, máscara, deseo y control de la propia imagen. The Ice Throne y Shadow & Ban amplían la Era 4 mediante proyectos complementarios, sin sustituir el Pilar I'm bad, so Bad.",
+    description: "Las obras complementarias de la adultez amplían las rutas y las tensiones conyugales sin sustituir el Pilar I'm bad, so Bad. The Ice Throne se vincula con la Ruta A de Dolly; An Oxbow Made, from Me y The End of My Blue Hell desarrollan la Ruta B de Violet. Shadow & Ban permanece como expansión visual conectada.",
     relation: "Proyectos complementarios · no son nuevos pilares cronológicos", covers: ["38-p36-the-ice-throne.webp", "59-p49-shadow-ban.webp"] },
   { eyebrow: "COLECCIÓN ANIMAL · ERA 4", title: "Therian Collection",
     subtitle: "Tres ramas animales, nueve pistas y una metamorfosis simbólica.",
@@ -146,12 +146,21 @@ const archiveProjectData = [
       { label: "Visitar el sitio", url: "https://darkcry10.github.io/TherianCollection/" },
       { label: "Ver el repositorio", url: "https://github.com/DarkCry10/TherianCollection" }
     ] },
-  { eyebrow: "ERA 3 · RAMA CONCEPTUAL", title: "Black Tuesday EP", subtitle: "La asfixia económica y el cansancio de la vida adulta.",
-    description: "Cadenas de números, deudas, intereses y trabajo convierten la precariedad en una presión cotidiana. Se conecta temáticamente con la ciudad y la vida adulta, sin ser uno de los cuatro Pilares matrices.",
+  { eyebrow: "ERA Z · RAMA MATERIAL", title: "Black Tuesday EP", subtitle: "La asfixia económica y el cansancio de la vida adulta.",
+    description: "Cadenas de números, deudas, intereses y trabajo convierten la precariedad en una presión cotidiana. Es una obra conectada con la dimensión material de la Era Z, sin ser uno de los cuatro Pilares matrices.",
     cover: "60-black-tuesday-ep.webp" },
-  { eyebrow: "PROYECTO ANUNCIADO · ARCHIVO DOMÉSTICO", title: "Smoke In The Kitchen", subtitle: "Un recetario de 1955 que se abre en dos decisiones.",
-    description: "Cinco recetas forman el tronco común. Después, Dolly's Path aviva el fuego y Violet's Decision permanece entre humo y anestesia. El formato de cocina transforma el deseo, el hambre y la resignación en lenguaje doméstico.",
-    relation: "Proyecto anunciado para el 26 de noviembre de 2026", cover: "61-smoke-in-the-kitchen.webp", links: [{ label: "Abrir el recetario de 1955", url: "https://darkcry10.github.io/SmokeInTheKitchen/" }] }
+  { eyebrow: "SUB-ERA 3.5 · FRACTURA EXTERNA", title: "Echoes of Blue EP", subtitle: "El umbral nocturno de la ciudad hacia los moteles.",
+    description: "Tres canciones —Midnight steps, Hotel bed y Walking through the blue Street— registran el impacto material del desamparo y la inanición. I.B. y Violet cruzan el umbral de los moteles y formalizan el intercambio somático por resguardo.",
+    relation: "Sub-era 3.5 · extensión del Pilar 3.0", cover: "18-p17-echoes-in-blue.webp" },
+  { eyebrow: "SUB-ERA 3.9 · UMBRAL TERMINAL", title: "Borrowed Warmth", subtitle: "Trece canciones sobre calor prestado y deterioro identitario.",
+    description: "Desde los 16 años hasta rozar los 20, I.B. pasa de la supervivencia desamparada al papel instrumental del falso cazador. Violet, Dolly, DCX e I.B. aparecen en una secuencia que culmina en Poisoned Fire. El CT definitivo de esta sub-era queda pendiente de integración.",
+    relation: "Sub-era 3.9 · puente hacia la adultez de Era Z", cover: "" },
+  { eyebrow: "ERA 4.9 · EXPANSIÓN DEL PILAR 4", title: "Bad Baby EP", subtitle: "Seis pistas bajo la etapa ejecutiva de DCX.",
+    description: "Double Trouble, Grrr grrr, Married dared, In your car, More/Dame más y Another prolongan la mutación de Era 4.0 sin reemplazar el cuarto Pilar I'm bad, so Bad.",
+    relation: "Era 4.9 · Dolly bajo el filtro ejecutivo de DCX", cover: "" },
+  { eyebrow: "ERA Z · ESTRENADO", title: "Smoke In The Kitchen", subtitle: "Un recetario doméstico que se abre en dos decisiones.",
+    description: "Cinco recetas forman el tronco común. Después, Dolly's Path aviva el fuego y Violet's Decision permanece entre humo y anestesia. El álbum articula el conflicto conyugal de la Era Z mediante la metáfora del hambre, la mesa y el hogar.",
+    relation: "Álbum estrenado · tronco común y rutas A/B", cover: "61-smoke-in-the-kitchen.webp", links: [{ label: "Abrir el recetario", url: "https://darkcry10.github.io/SmokeInTheKitchen/" }] }
 ];
 
 const songLoreDatabase = [
@@ -417,9 +426,9 @@ where only my lion can watch as I cry.`
   {
     title: "Cold All Around, Eat Cigarettes, Locked Door & Need The Green (Side B)",
     category: "home",
-    album: "A Plea for Shelter (Side B)",
+    album: "A Plea for Shelter (Side B · paralelo a Eras 3.5–3.9)",
     character: "I.B. 🫥",
-    analysis: "La novela sonora de la huida: Noche 0 en el asfalto helado ('Cold All Around'); fumar un cigarro para calmar el hambre conservando sus poemas ('Eat Cigarettes'); el engaño del hombre que cierra con llave para cobrar el techo con su cuerpo ('Locked Door'); y la decisión de cobrar dólares para no dormir en la estación ('Need The Green').",
+    analysis: "La novela sonora de la supervivencia urbana, narrada en paralelo al tramo de las Eras 3.5–3.9: Noche 0 en el asfalto helado ('Cold All Around'); fumar un cigarro para calmar el hambre conservando los poemas ('Eat Cigarettes'); el engaño del hombre que cierra con llave para cobrar el techo con su cuerpo ('Locked Door'); y la decisión de cobrar dólares para no dormir en la estación ('Need The Green'). Sus dos rutas finales —Soul Road y Body Road/Captivity— son desenlaces alternativos, no una secuencia lineal.",
     lyrics: `[Eat Cigarettes - Chorus]
 I've got nothing left but a single cigarette,
 So I'll smoke and I'll smoke to forget the regret...
@@ -550,6 +559,23 @@ Delete my age, pretend I'm danger
 Say my name like I'm a stranger
 You're not my father, but you could be my man.`
   }
+  {
+    title: "Echoes of Blue EP (Era 3.5)",
+    category: "chronology",
+    album: "Echoes of Blue EP · Era 3.5",
+    character: "Invisible Boy / Violet",
+    analysis: "Sub-era de fractura externa entre el Pilar 3.0 y el siguiente umbral. Midnight steps presenta el deambular nocturno y el intercambio de unas horas de calor; Hotel bed profundiza en el cuerpo como pago por refugio temporal; Walking through the blue Street muestra el intento de amortiguar los recuerdos con pastillas, audífonos y música. El EP registra el impacto material del desamparo y la inanición, no el colapso terminal de la Era 3.",
+    lyrics: ""
+  },
+  {
+    title: "Borrowed Warmth (Era 3.9)",
+    category: "chronology",
+    album: "Borrowed Warmth · Era 3.9",
+    character: "Violet / Dolly / DCX / Invisible Boy",
+    analysis: "Sub-era de umbral terminal y puente hacia la adultez. Su secuencia oficial de trece pistas es: Concrete Jungle, Hunter, Don't make the party stop, The Warm of Youth, Dead inside but still horny, Turn Off, The Dark Room, Red light, Dark room, A hug after sex, Drunk call, Ctrl+C, Bored y Poisoned Fire. El recorrido abarca desde los 16 años, pasa por los 18 y se aproxima a los 20; la confrontación de las vertientes Azul y Carmesí culmina en Poisoned Fire. El cuestionario técnico definitivo de esta sub-era continúa pendiente.",
+    lyrics: ""
+  },
+
 ];
 
 // 7. ÍNDICE OFICIAL DE LAS 169 OBRAS REGISTRADAS (CERTIFICADO Nº 2026-A-8311)
