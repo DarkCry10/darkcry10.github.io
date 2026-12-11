@@ -157,7 +157,7 @@ const archiveProjectData = [
     relation: "Sub-era 3.9 · puente hacia la adultez de Era Z", cover: "" },
   { eyebrow: "ERA 4.9 · EXPANSIÓN DEL PILAR 4", title: "Bad Baby EP", subtitle: "Seis pistas bajo la etapa ejecutiva de DCX.",
     description: "Double Trouble, Grrr grrr, Married dared, In your car, More/Dame más y Another prolongan la mutación de Era 4.0 sin reemplazar el cuarto Pilar I'm bad, so Bad.",
-    relation: "Era 4.9 · Dolly bajo el filtro ejecutivo de DCX", cover: "" },
+    relation: "Era 4.9 · Dolly bajo el filtro ejecutivo de DCX", cover: "20-p19-bad-baby.webp" },
   { eyebrow: "ERA Z · ESTRENADO", title: "Smoke In The Kitchen", subtitle: "Un recetario doméstico que se abre en dos decisiones.",
     description: "Cinco recetas forman el tronco común. Después, Dolly's Path aviva el fuego y Violet's Decision permanece entre humo y anestesia. El álbum articula el conflicto conyugal de la Era Z mediante la metáfora del hambre, la mesa y el hogar.",
     relation: "Álbum estrenado · tronco común y rutas A/B", cover: "61-smoke-in-the-kitchen.webp", links: [{ label: "Abrir el recetario", url: "https://darkcry10.github.io/SmokeInTheKitchen/" }] }
