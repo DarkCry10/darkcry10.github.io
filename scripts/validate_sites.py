@@ -15,6 +15,7 @@ PUBLIC_SITES = [
     "YourEromenos", "CrimsonSky", "APleaforShelter", "HorrorFilm",
     "MyLIVEHOME", "SmokeInTheKitchen", "los4pilares", "theatlas",
     "MommysPlayground", "TherianCollection", "altar-de-las-bestias",
+    "TheInvisibleBoy",
 ]
 EXPECTED_URLS = {
     BASE,
@@ -102,10 +103,6 @@ def main() -> int:
     for name in PUBLIC_SITES:
         validate_page(errors, name, SITES / name / "index.html", BASE + name + "/")
 
-    # This archive is deliberately excluded from the public sitemap and remains noindex.
-    validate_page(errors, "TheInvisibleBoy", SITES / "TheInvisibleBoy" / "index.html",
-                  BASE + "TheInvisibleBoy/", indexable=False, social=False)
-
     robots_path = ROOT / "robots.txt"
     if not robots_path.is_file() or "Sitemap: " + BASE + "sitemap.xml" not in robots_path.read_text(encoding="utf-8"):
         fail(errors, "robots.txt: missing sitemap declaration")
@@ -127,8 +124,6 @@ def main() -> int:
                 fail(errors, "sitemap.xml: missing " + ", ".join(sorted(missing)))
             if unexpected:
                 fail(errors, "sitemap.xml: unexpected URLs " + ", ".join(sorted(unexpected)))
-            if any("TheInvisibleBoy" in url for url in actual):
-                fail(errors, "sitemap.xml: noindex archive must not be listed")
         except ET.ParseError as exc:
             fail(errors, f"sitemap.xml: invalid XML: {exc}")
 
