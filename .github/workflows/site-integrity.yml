@@ -35,7 +35,7 @@ jobs:
             SmokeInTheKitchen los4pilares theatlas MommysPlayground \
             TherianCollection altar-de-las-bestias TheInvisibleBoy
           do
-            git clone --quiet --depth 1 "https://github.com/DarkCry10/DarkCry10/darkcry10.github.io.git" "sites/DarkCry10/darkcry10.github.io"
+            git clone --quiet --depth 1 "https://github.com/DarkCry10/\${repo}.git" "sites/\${repo}"
           done
 
       - name: Validate SEO, sitemap and visibility rules
