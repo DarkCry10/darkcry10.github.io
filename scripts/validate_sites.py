@@ -83,7 +83,6 @@ def validate_page(errors: list[str], label: str, path: Path, expected_url: str,
         fail(errors, f"{label}: private/archive page must retain noindex")
     if not indexable and "nofollow" in robots:
         fail(errors, f"{label}: noindex archive must remain crawlable (remove nofollow)")
-        fail(errors, f"{label}: private/archive page must retain noindex")
 
     if social:
         for key in ("og:title", "og:description", "og:url", "twitter:card",
