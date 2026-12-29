@@ -1,0 +1,42 @@
+name: Site integrity and SEO validation
+
+on:
+  push:
+    branches: [main]
+    paths:
+      - "**.html"
+      - "app.js"
+      - "sitemap.xml"
+      - "robots.txt"
+      - "scripts/**"
+      - ".github/workflows/**"
+  schedule:
+    - cron: "23 9 * * 1"
+  workflow_dispatch:
+
+permissions:
+  contents: read
+
+jobs:
+  validate:
+    name: Validate portal and connected sites
+    runs-on: ubuntu-latest
+    steps:
+      - name: Check out main portal
+        uses: actions/checkout@v4
+
+      - name: Check out public sibling sites
+        shell: bash
+        run: |
+          set -euo pipefail
+          mkdir -p sites
+          for repo in \
+            YourEromenos CrimsonSky APleaforShelter HorrorFilm MyLIVEHOME \
+            SmokeInTheKitchen los4pilares theatlas MommysPlayground \
+            TherianCollection altar-de-las-bestias TheInvisibleBoy
+          do
+            git clone --quiet --depth 1 "https://github.com/DarkCry10/DarkCry10/darkcry10.github.io.git" "sites/DarkCry10/darkcry10.github.io"
+          done
+
+      - name: Validate SEO, sitemap and visibility rules
+        run: python3 scripts/validate_sites.py
