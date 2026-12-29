@@ -25,7 +25,7 @@ jobs:
       - name: Check out main portal
         uses: actions/checkout@v4
 
-      - name: Check out public sibling sites
+      - name: Retrieve public sibling page headers
         shell: bash
         run: |
           set -euo pipefail
@@ -35,7 +35,10 @@ jobs:
             SmokeInTheKitchen los4pilares theatlas MommysPlayground \
             TherianCollection altar-de-las-bestias TheInvisibleBoy
           do
-            git clone --quiet --depth 1 "https://github.com/DarkCry10/${repo}.git" "sites/${repo}"
+            mkdir -p "sites/${repo}"
+            curl --fail --silent --show-error --location \
+              "https://raw.githubusercontent.com/DarkCry10/${repo}/main/index.html" \
+              --output "sites/${repo}/index.html"
           done
 
       - name: Validate SEO, sitemap and visibility rules
