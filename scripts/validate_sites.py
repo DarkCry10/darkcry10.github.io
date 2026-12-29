@@ -81,6 +81,9 @@ def validate_page(errors: list[str], label: str, path: Path, expected_url: str,
         fail(errors, f"{label}: public page unexpectedly has noindex")
     if not indexable and "noindex" not in robots:
         fail(errors, f"{label}: private/archive page must retain noindex")
+    if not indexable and "nofollow" in robots:
+        fail(errors, f"{label}: noindex archive must remain crawlable (remove nofollow)")
+        fail(errors, f"{label}: private/archive page must retain noindex")
 
     if social:
         for key in ("og:title", "og:description", "og:url", "twitter:card",
@@ -134,7 +137,8 @@ def main() -> int:
     main_html = (ROOT / "index.html").read_text(encoding="utf-8")
     app_js = (ROOT / "app.js").read_text(encoding="utf-8")
     for url in (BASE + "los4pilares/", BASE + "theatlas/",
-                BASE + "TherianCollection/", BASE + "altar-de-las-bestias/"):
+                BASE + "TherianCollection/", BASE + "altar-de-las-bestias/",
+                BASE + "TheInvisibleBoy/"):
         if url not in main_html and url not in app_js:
             fail(errors, f"portal: missing internal discovery link {url}")
 
