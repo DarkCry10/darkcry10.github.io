@@ -20,6 +20,8 @@ PUBLIC_SITES = [
 EXPECTED_URLS = {
     BASE,
     BASE + "pilares.html",
+    BASE + "links/",
+    BASE + "epk/",
     *(BASE + name + "/" for name in PUBLIC_SITES),
 }
 
@@ -99,6 +101,8 @@ def main() -> int:
 
     validate_page(errors, "portal", ROOT / "index.html", BASE)
     validate_page(errors, "four pillars", ROOT / "pilares.html", BASE + "pilares.html")
+    validate_page(errors, "links hub", ROOT / "links" / "index.html", BASE + "links/")
+    validate_page(errors, "press kit", ROOT / "epk" / "index.html", BASE + "epk/")
 
     for name in PUBLIC_SITES:
         validate_page(errors, name, SITES / name / "index.html", BASE + name + "/")
