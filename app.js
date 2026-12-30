@@ -125,7 +125,7 @@ const archiveProjectData = [
     relation: "Archivo transversal", cover: "29-p27-the-invisible-boy-2-0-the-dark-side-of-the-moon.webp" },
   { eyebrow: "ARCHIVO DE PERSONAJE · KERNEL", title: "The Invisible Boy", subtitle: "El archivo central de I.B.: identidad, símbolos, cronología y colección visual.",
     description: "Un expediente artístico dedicado al personaje que funciona como núcleo biográfico de DarkCry 1.0. Reúne su ficha, evolución, discografía, símbolos y archivo visual en un sitio independiente.",
-    relation: "Archivo de personaje · página rastreable con directiva noindex", links: [{ label: "Abrir el archivo de I.B.", url: "https://darkcry10.github.io/TheInvisibleBoy/" }] },
+    relation: "Biografía de personaje", cover: "01-p01-the-invisible-boy.webp", links: [{ label: "Abrir el archivo de I.B.", url: "https://darkcry10.github.io/TheInvisibleBoy/" }] },
   { eyebrow: "DIARIO · ARCHIVO RELACIONAL", title: "Your Eromenos", subtitle: "Confesión, doce entradas y una segunda historia en las láminas.",
     description: "Un manifiesto íntimo construido con apuntes escolares, llaves, espejos, puertas y referencias clásicas. El diario cuenta una versión; los objetos y las imágenes conservan indicios que no siempre se verbalizan.",
     relation: "Vínculo de Eros · no debe confundirse con la historia de Toño", cover: "Your Eromenos.webp", coverThumb: "01-webp-alta/Your Eromenos.webp",
