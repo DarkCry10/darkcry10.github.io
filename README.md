@@ -88,3 +88,15 @@ La versión editorial 1.5 amplía el portal sin alterar la jerarquía del canon 
 ## Autoría textual y proceso creativo
 
 La escritura narrativa, poética y lírica de las letras de DarkCry 1.0 es 100 % obra de Jesús Ríos Vásquez. La mayoría de las canciones se basa en experiencias propias, narradas y compuestas por el artista mediante su trabajo de composición, poesía y escritura de letras. SadMuse no redacta ni inventa letras: únicamente da forma y adapta poemas que ya existen. Suno aporta sonido, voz y realización musical para dar vida a esos textos. Donna AI se utilizó solo durante la etapa inicial del proyecto y en la creación de los cuatro Pilares. La tecnología participa en la adaptación y producción; no sustituye la autoría humana del texto.
+
+## Fragmentos públicos de letras y datos estructurados
+
+- El portal publica fragmentos cortos seleccionados (coro o estrofa representativa, incluyendo los versos publicados en las imágenes líricas de Instagram/Pinterest cuando existen) para **122 de las 169 obras** del compendio oficial (`2026-A-8311`), manteniendo **47 obras** únicamente como título registrado sin fragmento público por criterio editorial (contenido íntimo/sensible).
+- Los fragmentos están presentes en el HTML estático de `index.html` (agrupados por era y álbum con enlaces directos `https://darkcry10.github.io/#<slug>`), en el buscador interactivo de `app.js` y en el bloque JSON-LD (`MusicGroup` + `MusicComposition`) para su indexación en buscadores.
+- Para regenerar el HTML estático, el JSON-LD y los datos en `app.js` desde `data/fragments-169.json`:
+
+```bash
+python3 scripts/build_fragments.py
+```
+
+- Nunca se suben letras completas ni compilaciones íntegras al repositorio. La letra completa se facilita previa autorización del artista.
