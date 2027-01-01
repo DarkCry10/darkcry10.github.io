@@ -47,16 +47,11 @@ El índice contiene 169 títulos procedentes de la compilación. Las fichas del 
 
 Los botones de las fichas dirigen a una solicitud de acceso al artista y ya no enlazan directamente con las ediciones completas desde la interfaz del portal.
 
-## Documentos de archivo y limitación de seguridad
+## Documentos completos
 
-Se conservan en el repositorio, sin borrarlos ni reemplazarlos, las ediciones textuales públicas existentes:
+El repositorio ya no aloja la compilación completa del poemario (ni en PDF ni en HTML). El portal muestra solo fragmentos curatoriales seleccionados de cada letra. Las solicitudes de lectura completa o de documentos no publicados deben dirigirse a **mriospard@gmail.com**.
 
-- `assets/documents/El-Chico-Invisible-Compilacion-Textual-Publica.pdf`
-- `assets/documents/Compilacion-El-Chico-Invisible-Edicion-Textual-Publica.html`
-
-Estas ediciones omiten RUT, domicilio y código de validación del certificado. El portal ya no ofrece enlaces directos de descarga; las solicitudes de lectura completa o de documentos no publicados deben dirigirse a **mriospard@gmail.com**.
-
-**Limitación técnica:** este proyecto se publica como sitio estático desde un repositorio público en GitHub. Por tanto, retirar los enlaces de la interfaz no vuelve privados los archivos que siguen alojados en el repositorio: sus rutas pueden descubrirse y abrirse directamente. Una pantalla de contraseña implementada solo en JavaScript no ofrecería protección real. Para imponer autenticación efectiva, los documentos deberán residir en un servicio privado o detrás de un servidor que verifique permisos. Esta limitación se declara para no confundir una solicitud editorial con una protección criptográfica.
+**Nota técnica:** este sitio es estático y se publica desde un repositorio público, así que cualquier archivo que se suba aquí queda accesible por su ruta. Los documentos completos deben permanecer fuera del repositorio.
 
 ## Criterios de mantenimiento
 
