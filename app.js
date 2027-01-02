@@ -135,7 +135,7 @@ const archiveProjectData = [
     relation: "Cuando has vivido tan frío y triste por mucho tiempo, incluso una pequeña chispa puede encender un gran calor dentro de ti, tu corazón e incluso mucho más.", cover: "10-p09-when-the-sky-turned-crimson-and-warm-side-a.webp", links: [{ label: "Leer el diario perdido", url: "https://darkcry10.github.io/CrimsonSky/" }] },
   { eyebrow: "MASTER TAPE · 13 PISTAS", title: "The Horror Film That Is My Life", subtitle: "La biografía convertida en una cinta VHS de terror.",
     description: "Trece películas y tres Tracking Markers organizan experiencias de infancia, juventud y adultez. El terror funciona como lenguaje para nombrar aquello que antes no podía explicarse.",
-    relation: "Lectura biográfica y transversal", cover: "30-p28-the-horror-film-that-is-my-life.webp", links: [{ label: "Explorar la cinta maestra", url: "https://darkcry10.github.io/HorrorFilm/" }] },
+    relation: "Son las 3:33 AM en algún lugar del mundo, así que… Ven y reproduce la cinta, ¿Que podría salir mal? ", cover: "30-p28-the-horror-film-that-is-my-life.webp", links: [{ label: "Explorar la cinta maestra", url: "https://darkcry10.github.io/HorrorFilm/" }] },
   { eyebrow: "ERA Z · EXPANSIONES DE RUTA", title: "Dolly & DCX — The Ice Throne / Shadow & Ban",
     subtitle: "Identidad, máscara, autonomía y conflicto con la interfaz.",
     description: "Las obras complementarias de la adultez amplían las rutas y las tensiones conyugales sin sustituir el Pilar I'm bad, so Bad. The Ice Throne se vincula con la Ruta A de Dolly; An Oxbow Made, from Me y The End of My Blue Hell desarrollan la Ruta B de Violet. Shadow & Ban permanece como expansión visual conectada.",
