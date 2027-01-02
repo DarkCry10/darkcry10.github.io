@@ -163,7 +163,7 @@ const archiveProjectData = [
     relation: "Era 4.9 · Dolly bajo el filtro ejecutivo de DCX", cover: "20-p19-bad-baby.webp" },
   { eyebrow: "ERA Z · ESTRENADO", title: "Smoke In The Kitchen", subtitle: "Un recetario doméstico que se abre en dos decisiones.",
     description: "Cinco recetas forman el tronco común. Después, Dolly's Path aviva el fuego y Violet's Decision permanece entre humo y anestesia. El álbum articula el conflicto conyugal de la Era Z mediante la metáfora del hambre, la mesa y el hogar.",
-    relation: "Álbum estrenado · tronco común y rutas A/B", cover: "61-smoke-in-the-kitchen.webp", links: [{ label: "Abrir el recetario", url: "https://darkcry10.github.io/SmokeInTheKitchen/" }] },
+    relation: "La cocina está encendida, el fuego es lento pero, ¿alcanzarás a salir antes de que el humo llene la casa o te quedarás dentro?", cover: "61-smoke-in-the-kitchen.webp", links: [{ label: "Abrir el recetario", url: "https://darkcry10.github.io/SmokeInTheKitchen/" }] },
    { eyebrow: "JUEGO TÁCTICO · PLAYTEST 1.0", title: "El Altar de las Bestias", subtitle: "Un simulador asimétrico del bestiario de DarkCry 1.0.",
      description: "Experiencia táctica local con modo contra IA o para dos personas en el mismo dispositivo. Una adaptación digital de prueba basada en el Manual Oficial Homologado v2.0; no es multijugador en línea.",
      relation: "Proyecto interactivo complementario · Playtest local", links: [{ label: "Jugar en el navegador", url: "https://darkcry10.github.io/altar-de-las-bestias/" }] }
