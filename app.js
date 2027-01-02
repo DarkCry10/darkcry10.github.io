@@ -113,7 +113,7 @@ const archiveProjectData = [
     relation: "Invisible Boy dejó su cuaderno para colorear olvidado debajo de la cama, mira, tiene algunos dibujos interesantes, espera… ¿Qué es eso?", cover: "33-p31-my-live-home-side-a.webp", links: [{ label: "Abrir el cuaderno de dibujo", url: "https://darkcry10.github.io/MyLIVEHOME/" }] },
   { eyebrow: "SUPERVIVENCIA · SIDE B", title: "A Plea for Shelter", subtitle: "Un teléfono encontrado y dos particiones de memoria.",
     description: "El Side B adopta la forma de un expediente telefónico recuperado y narra la supervivencia urbana en paralelo al tramo de las Eras 3.5–3.9. Su cierre conserva dos desenlaces alternativos: Soul Road y Body Road (Captivity).",
-    relation: "Side B paralelo a las Eras 3.5–3.9; no es un Pilar ni una continuación lineal", cover: "35-p33-a-plea-for-shelter-my-live-home-side-b.webp", links: [{ label: "Encontrar el teléfono", url: "https://darkcry10.github.io/APleaforShelter/" }] },
+    relation: "Has encontrado un teléfono celular en la terminal de buses, antes de devolverlo ¿deberíamos ver que oculta dentro?, digo antes de que se acabe la bateria", cover: "35-p33-a-plea-for-shelter-my-live-home-side-b.webp", links: [{ label: "Encontrar el teléfono", url: "https://darkcry10.github.io/APleaforShelter/" }] },
   { eyebrow: "ERA X · ARCHIVO MATERNO", title: "Mommy's Playground", subtitle: "La infancia narrada desde la lógica de los juguetes.",
     description: "Yoyos, trompos y pelotas dejan de ser objetos inocentes: la metáfora del juego permite observar el control y la manipulación desde una voz distinta a la de I.B.",
     relation: "Obra conceptual conectada con el origen", cover: "34-p32-mommy-s-playground.webp",
