@@ -128,7 +128,7 @@ const archiveProjectData = [
     relation: "Biografía de personaje", cover: "01-p01-the-invisible-boy.webp", links: [{ label: "Abrir el archivo de I.B.", url: "https://darkcry10.github.io/TheInvisibleBoy/" }] },
   { eyebrow: "DIARIO · ARCHIVO RELACIONAL", title: "Your Eromenos", subtitle: "Confesión, doce entradas y una segunda historia en las láminas.",
     description: "Un manifiesto íntimo construido con apuntes escolares, llaves, espejos, puertas y referencias clásicas. El diario cuenta una versión; los objetos y las imágenes conservan indicios que no siempre se verbalizan.",
-    relation: "Vínculo de Eros · no debe confundirse con la historia de Toño", cover: "Your Eromenos.webp", coverThumb: "01-webp-alta/Your Eromenos.webp",
+    relation: "Un secreto de un amor prohibido que I.B. estuvo mucho tiempo investigando y descubrió que en la antigua Grecia era normal", cover: "Your Eromenos.webp", coverThumb: "01-webp-alta/Your Eromenos.webp",
     links: [{ label: "Abrir la investigación escolar", url: "https://darkcry10.github.io/YourEromenos/" }] },
   { eyebrow: "DIARIO · ERA 1.9", title: "When the sky turned crimson (and warm)", subtitle: "Una libreta perdida organizada por días, semanas y meses.",
     description: "El relato de I.B. y Toño se despliega como un doble acto: ilusión de refugio, encuentro, conflicto religioso, memoria corporal y pérdida. Es un vínculo distinto al de Your Eromenos.",
