@@ -132,7 +132,7 @@ const archiveProjectData = [
     links: [{ label: "Abrir la investigación escolar", url: "https://darkcry10.github.io/YourEromenos/" }] },
   { eyebrow: "DIARIO · ERA 1.9", title: "When the sky turned crimson (and warm)", subtitle: "Una libreta perdida organizada por días, semanas y meses.",
     description: "El relato de I.B. y Toño se despliega como un doble acto: ilusión de refugio, encuentro, conflicto religioso, memoria corporal y pérdida. Es un vínculo distinto al de Your Eromenos.",
-    relation: "Toño y Eros son personajes distintos", cover: "10-p09-when-the-sky-turned-crimson-and-warm-side-a.webp", links: [{ label: "Leer el diario perdido", url: "https://darkcry10.github.io/CrimsonSky/" }] },
+    relation: "Cuando has vivido tan frío y triste por mucho tiempo, incluso una pequeña chispa puede encender un gran calor dentro de ti, tu corazón e incluso mucho más.", cover: "10-p09-when-the-sky-turned-crimson-and-warm-side-a.webp", links: [{ label: "Leer el diario perdido", url: "https://darkcry10.github.io/CrimsonSky/" }] },
   { eyebrow: "MASTER TAPE · 13 PISTAS", title: "The Horror Film That Is My Life", subtitle: "La biografía convertida en una cinta VHS de terror.",
     description: "Trece películas y tres Tracking Markers organizan experiencias de infancia, juventud y adultez. El terror funciona como lenguaje para nombrar aquello que antes no podía explicarse.",
     relation: "Lectura biográfica y transversal", cover: "30-p28-the-horror-film-that-is-my-life.webp", links: [{ label: "Explorar la cinta maestra", url: "https://darkcry10.github.io/HorrorFilm/" }] },
