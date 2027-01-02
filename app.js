@@ -116,7 +116,7 @@ const archiveProjectData = [
     relation: "Has encontrado un teléfono celular en la terminal de buses, antes de devolverlo ¿deberíamos ver que oculta dentro?, digo antes de que se acabe la bateria", cover: "35-p33-a-plea-for-shelter-my-live-home-side-b.webp", links: [{ label: "Encontrar el teléfono", url: "https://darkcry10.github.io/APleaforShelter/" }] },
   { eyebrow: "ERA X · ARCHIVO MATERNO", title: "Mommy's Playground", subtitle: "La infancia narrada desde la lógica de los juguetes.",
     description: "Yoyos, trompos y pelotas dejan de ser objetos inocentes: la metáfora del juego permite observar el control y la manipulación desde una voz distinta a la de I.B.",
-    relation: "Obra conceptual conectada con el origen", cover: "34-p32-mommy-s-playground.webp",
+    relation: "El viejo y confiable manual de mamá. No hay nada mejor que la crianza de la vieja escuela, ¿o tú qué opinas?", cover: "34-p32-mommy-s-playground.webp",
     links: [
       { label: "Abrir la guía disciplinaria", url: "https://darkcry10.github.io/MommysPlayground/" }
     ] },
