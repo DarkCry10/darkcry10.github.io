@@ -143,11 +143,10 @@ const archiveProjectData = [
   { eyebrow: "COLECCIÓN ANIMAL · ERA 4", title: "Therian Collection",
     subtitle: "Tres ramas animales, nueve pistas y una metamorfosis simbólica.",
     description: "Doggy / Wao, Kittens / Miau y Panthera / Feral organizan una colección musical y narrativa sobre deseo, fidelidad, autoridad, consentimiento, vulnerabilidad y territorialidad. Sus portadas originales, las convergencias con otras obras y la lectura de sus símbolos se reúnen en un sitio propio. Es una expansión complementaria de la Era 4, no un quinto Pilar.",
-    relation: "Colección complementaria · 3 ramas · 9 pistas",
+    relation: "¿Sabes que es un Therian?, bueno nosotros tampoco, pero en su lugar puedes explorar la colección de canciones de la gatita traviesa Dolly o su posterior evolución a toda una fiera, ¿Te adentraras a su fauces?" ,
     covers: ["49-p45-therian-collection-daddy-s-big-c-ck.webp", "51-p46-therian-collection-kitty-kitty.webp", "52-p47-therian-collection-grrr-grrr.webp"],
     links: [
-      { label: "Visitar el sitio", url: "https://darkcry10.github.io/TherianCollection/" },
-      { label: "Ver el repositorio", url: "https://github.com/DarkCry10/TherianCollection" }
+      { label: "Visitar el sitio", url: "https://darkcry10.github.io/TherianCollection/" }
     ] },
   { eyebrow: "ERA Z · RAMA MATERIAL", title: "Black Tuesday EP", subtitle: "La asfixia económica y el cansancio de la vida adulta.",
     description: "Cadenas de números, deudas, intereses y trabajo convierten la precariedad en una presión cotidiana. Es una obra conectada con la dimensión material de la Era Z, sin ser uno de los cuatro Pilares matrices.",
