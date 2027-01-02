@@ -110,7 +110,7 @@ const pillarEraData = [
 const archiveProjectData = [
   { eyebrow: "ERA 1.0 · ORIGEN · SIDE A", title: "My LIVE “HOME”", subtitle: "El cuaderno que conserva la infancia de Invisible Boy.",
     description: "Una memoria doméstica presentada como cuaderno infantil: dibujos, crayones, pequeños objetos y anotaciones que dejan ver lo que el niño todavía no sabe explicar.",
-    relation: "Archivo de origen", cover: "33-p31-my-live-home-side-a.webp", links: [{ label: "Abrir el cuaderno de dibujo", url: "https://darkcry10.github.io/MyLIVEHOME/" }] },
+    relation: "Invisible Boy dejó su cuaderno para colorear olvidado debajo de la cama, mira, tiene algunos dibujos interesantes, espera… ¿Qué es eso?", cover: "33-p31-my-live-home-side-a.webp", links: [{ label: "Abrir el cuaderno de dibujo", url: "https://darkcry10.github.io/MyLIVEHOME/" }] },
   { eyebrow: "SUPERVIVENCIA · SIDE B", title: "A Plea for Shelter", subtitle: "Un teléfono encontrado y dos particiones de memoria.",
     description: "El Side B adopta la forma de un expediente telefónico recuperado y narra la supervivencia urbana en paralelo al tramo de las Eras 3.5–3.9. Su cierre conserva dos desenlaces alternativos: Soul Road y Body Road (Captivity).",
     relation: "Side B paralelo a las Eras 3.5–3.9; no es un Pilar ni una continuación lineal", cover: "35-p33-a-plea-for-shelter-my-live-home-side-b.webp", links: [{ label: "Encontrar el teléfono", url: "https://darkcry10.github.io/APleaforShelter/" }] },
